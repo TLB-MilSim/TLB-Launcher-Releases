@@ -52,8 +52,8 @@ Steam has to be running. The launcher updates itself; you don't need to download
 
 | Channel | Gets | Set in |
 |---|---|---|
-| **Stable** (default) | Public releases, e.g. `0.7.0` | Settings → Update channel |
-| **Testing** | Also dev builds (prereleases), e.g. `0.7.4` | Settings → Update channel |
+| **Stable** (default) | Public releases, e.g. `0.9.0` | Settings → Update channel |
+| **Testing** | Also dev builds (prereleases), e.g. `0.9.1` | Settings → Update channel |
 
 Every update is signed, and the launcher checks the signature before installing.
 
