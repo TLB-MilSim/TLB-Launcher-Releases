@@ -19,10 +19,11 @@ Steam has to be running. The launcher updates itself; you don't need to download
 ## What it does
 
 - **Servers.** The TLB servers with live status, map, mission and players. **Join** starts Arma 3 straight into the server, with the server's modpack. Password-protected servers ask for the password once per session. Your Steam Play button and Arma 3 Launcher settings are left alone, and BattlEye is not used.
-- **Modpacks.** One modpack per server. The launcher checks your Steam Workshop folder against it and subscribes to everything missing in one go. It shows the version, download size, base mods and optional mods, with the recommended ones ticked. Each modpack is also added to the Arma 3 Launcher as a preset, and can be exported as an `.html` preset.
+- **Modpacks.** One modpack per server. The launcher checks your Steam Workshop folder against it and subscribes to everything missing in one go. It shows the version, download size, base mods and optional mods, with the recommended ones ticked. Each modpack is also added to the Arma 3 Launcher as a preset, and can be exported as an `.html` preset. **Play with this modpack** starts Arma 3 with your selected mods without joining a server.
+- **Mod clean-up.** Finds Workshop mods that no TLB modpack uses anymore, from archived packs or taken out of a pack in an older version, and shows how much space they take. When there's 1 GB or more to free, a popup and a banner on the Modpacks page tell you. You pick which ones to remove (**Clean up mods** on the Modpacks page), and the launcher unsubscribes them through Steam. Mods you subscribed to yourself, mods in your own presets and mods you mark **Keep** are never ticked.
 - **News and events.** Unit news, the message of the day, and upcoming operations and trainings with RSVP.
 - **Profile.** Your unit record, attendance history and qualification badges.
-- **Discord.** Shows TLB on your Discord profile, with **Join TLB** and **Website** buttons.
+- **Discord.** Shows TLB on your Discord profile, with **Join TLB** and **Website** buttons. In **Settings** you pick what it shows: the unit, your rank and role, your squad, your service record, the next operation, or several in turn. Hovering over your rank badge on Discord shows your rank and when you were promoted.
 - **Steam library artwork.** Optional (**Settings** → *Replace Steam library artwork*): Arma 3 gets the TLB cover, background, logo and wide cover in your Steam library. Restart Steam to see changes.
 - **Settings.** Launch parameters, download bandwidth limit, ACRE2 / TeamSpeak plugin, a mod health check, and the update channel.
 
@@ -37,6 +38,15 @@ Steam has to be running. The launcher updates itself; you don't need to download
 </table>
 
 *Top left and bottom: an illustration of Steam's library with TLB artwork switched on. Top right: TLB on a Discord profile.*
+
+<table>
+<tr>
+<td width="50%"><img src="images/mod-cleanup-list.png" alt="Clean up unused mods: 25 mods (30.04 GB) no longer used by TLB, each with the archived modpack it came from, its size, and Workshop and Keep links"></td>
+<td><img src="images/mod-cleanup-groups.png" alt="Clean up unused mods with the groups folded: No longer used by TLB, Not from TLB, and In use"></td>
+</tr>
+</table>
+
+*Mod clean-up. Left: the mods no TLB modpack uses anymore, each with the pack it was last in. Right: the same list folded into its three groups; only the first is ticked to remove.*
 
 ## Updates
 
